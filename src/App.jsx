@@ -1,4 +1,4 @@
-import { useState } from 'react'
+{/*import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
@@ -116,6 +116,28 @@ function App() {
       <div className="ticks"></div>
       <section id="spacer"></section>
     </>
+  )
+}
+
+export default App*/}
+import { Routes, Route } from 'react-router-dom'
+import Home from './pages/Home'
+import About from './pages/About'
+import Contact from './pages/Contact'
+import Navbar from './components/Navbar'
+import LOGIN from './pages/SignIn'
+function App() {
+  return (
+    <div>
+      <Navbar />
+      <LOGIN />
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/about" element={<About />} />
+        <Route path="/contact" element={<Contact />} />
+        <Route path="/LOGIN" element={<LOGIN />} />
+      </Routes>
+    </div>
   )
 }
 
